@@ -21,14 +21,14 @@ class Distance {
     }
 };
 
-int main(){
-    int x;
-    cout<<"Enter basic class type:";
-    cin>>x;
-    Distance d(x);
-    d.display();
-    return 0;
-}
+// int main(){
+//     int x;
+//     cout<<"Enter basic class type:";
+//     cin>>x;
+//     Distance d(x);
+//     d.display();
+//     return 0;
+// }
 
 class bc{
     int x;
@@ -41,10 +41,10 @@ class bc{
     }
 };
 
-int main()
-{
-    bc ob;
-    ob = 99;
-    ob.display();
-    return 0;
-}
+// int main()
+// {
+//     bc ob;
+//     ob = 99;
+//     ob.display();
+//     return 0;
+// }
